@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+#Navbar {
+    padding: px;
+    height: 60px;;
+    background-color: #0f1111;
+}
+
+button {
+    background-color: orange;
+}
+
+#logo {
+    color: orange;
+    widht: 25px;
+    height: 25px;
+}
+
+a {
+    margin-right: 200px;
+    font-size: 20px;
+    text-decoration: none;
+}
+input {
+    color: black;
+}
+
+footer {
+    color: black;
+}
+
+#content {
+    height: 800px;
+}
+
+#contentbox1 {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+    color: #0f1111;
+    background-image: url(puma.jpg) ;
+    background-size: cover;
+}
+#contentbox2 {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+    color: #0f1111;
+    background-image: url(denimjacket.jpg) ;
+    background-size: cover;
+}
+#contentbox3 {
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+    color: #0f1111;
+    background-image: url(lenovo.jpg) ;
+    background-size: cover;
+}
+
+footer {
+    background-color: #0f1111;
+    color: white;
+    text-align: center;
+}
